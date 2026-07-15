@@ -1,0 +1,661 @@
+```html
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>남해 2박 3일 힐링 여행 플래너</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap');
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #f8fafc;
+        }
+        .safe-bottom {
+            padding-bottom: calc(env(safe-area-inset-bottom) + 4rem);
+        }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <div class="max-w-md mx-auto min-h-screen bg-white shadow-xl flex flex-col relative">
+        <!-- Header -->
+        <header class="bg-gradient-to-r from-emerald-600 to-teal-600 text-white p-5 sticky top-0 z-50 shadow-md">
+            <div class="flex justify-between items-center">
+                <div>
+                    <span class="text-xs bg-emerald-500/50 px-2 py-1 rounded-full font-semibold">9/15(화) ~ 9/17(목)</span>
+                    <h1 class="text-2xl font-bold mt-1">남해 2박 3일 동반 여행</h1>
+                </div>
+                <div class="text-right">
+                    <p class="text-xs text-emerald-100">60대 중반 부부 네 분</p>
+                    <p class="text-sm font-semibold text-amber-300">예산 1,000,000원</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content Area -->
+        <main class="flex-1 p-4 safe-bottom overflow-y-auto">
+            
+            <!-- PAGE 1: 여행 계획 -->
+            <div id="page-schedule" class="page-content">
+                <div class="mb-4 bg-emerald-50 border border-emerald-200 p-3 rounded-xl flex items-start gap-2">
+                    <i data-lucide="info" class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5"></i>
+                    <p class="text-xs text-emerald-800 leading-relaxed">
+                        <strong>숙소 고정:</strong> 남해로의펜션 (동부대로1122번길)<br>
+                        자차 이동 기준 최적 동선으로 설계되었습니다. 각 일자별 구글 지도 경로 확인이 가능합니다.
+                    </p>
+                </div>
+
+                <!-- 1일차 -->
+                <div class="mb-8">
+                    <div class="flex justify-between items-center mb-3">
+                        <h2 class="text-lg font-bold flex items-center gap-2 text-emerald-700">
+                            <span class="bg-emerald-600 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs">1</span>
+                            9월 15일 (화) - 다랭이마을 코스
+                        </h2>
+                        <!-- 구글맵 실링크 (출발지: 섬이정원 -> 가천다랭이마을 -> 다랭이맛집 -> 더웨이닝커피 -> 남해로의펜션) -->
+                        <a href="https://www.google.com/maps/dir/%EC%84%AC%EC%9D%B4%EC%A0%95%EC%9B%90/%EB%8D%94%EC%9B%A8%EC%9D%B4%EB%8B%9D%EC%BB%A4%ED%94%BC+%EB%8B%A4%EB%9E%AD%EC%9D%B4%EB%A7%88%EC%9D%84%EC%A0%90/%EA%B0%80%EC%B2%9C%EB%8B%A4%EB%9E%AD%EC%9D%B4%EB%A7%88%EC%9D%84/%EB%8B%A4%EB%9E%AD%EC%9D%B4%EB%A7%9B%EC%A7%91/%EB%82%A8%ED%95%B4%EB%A1%9C%EC%9D%98%ED%8E%9C%EC%85%98" target="_blank" class="text-xs text-blue-600 hover:underline flex items-center gap-1 font-medium bg-blue-50 px-2 py-1 rounded">
+                            <i data-lucide="map" class="w-3.5 h-3.5"></i> 지도 경로
+                        </a>
+                    </div>
+
+                    <div class="relative border-l-2 border-emerald-200 ml-3 pl-4 space-y-4">
+                        <!-- 섬이정원 -->
+                        <div class="relative">
+                            <span class="absolute -left-[21px] top-1.5 bg-emerald-600 rounded-full w-2 h-2"></span>
+                            <div class="flex justify-between text-xs text-slate-500">
+                                <span>10:30</span>
+                                <span class="bg-slate-100 px-1.5 py-0.5 rounded text-[10px]">도착 및 관광</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-base">섬이정원</h3>
+                            <p class="text-xs text-slate-600 mt-0.5">유럽식 개인 정원 산책, 인생샷 스팟</p>
+                        </div>
+
+                        <!-- 가천다랭이마을 & 점심 -->
+                        <div class="relative">
+                            <span class="absolute -left-[21px] top-1.5 bg-emerald-600 rounded-full w-2 h-2"></span>
+                            <div class="flex justify-between text-xs text-slate-500">
+                                <span>12:00</span>
+                                <span class="bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded text-[10px] font-semibold">점심식사</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-base">가천다랭이마을 & 다랭이맛집</h3>
+                            <p class="text-xs text-slate-600 mt-0.5">해안 절벽 계단식 논 감상 후 다랭이맛집에서 멸치쌈밥과 갈치조림 점심 식사</p>
+                        </div>
+
+                        <!-- 더웨이닝커피 다랭이마을점 -->
+                        <div class="relative">
+                            <span class="absolute -left-[21px] top-1.5 bg-emerald-600 rounded-full w-2 h-2"></span>
+                            <div class="flex justify-between text-xs text-slate-500">
+                                <span>14:00</span>
+                                <span class="bg-slate-100 px-1.5 py-0.5 rounded text-[10px]">휴식 & 커피</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-base">더웨이닝커피 다랭이마을점</h3>
+                            <p class="text-xs text-slate-600 mt-0.5">탁 트인 바다 전망을 보며 시원한 커피 타임</p>
+                        </div>
+
+                        <!-- 숙소 체크인 -->
+                        <div class="relative">
+                            <span class="absolute -left-[21px] top-1.5 bg-emerald-600 rounded-full w-2 h-2"></span>
+                            <div class="flex justify-between text-xs text-slate-500">
+                                <span>16:00</span>
+                                <span class="bg-teal-100 text-teal-800 px-1.5 py-0.5 rounded text-[10px] font-semibold">숙소 체크인</span>
+                            </div>
+                            <h3 class="font-bold text-teal-800 text-base">남해로의펜션</h3>
+                            <p class="text-xs text-slate-600 mt-0.5">체크인 후 방 배정 및 가벼운 휴식 (동부대로1122번길)</p>
+                        </div>
+
+                        <!-- 저녁 식사 및 휴식 -->
+                        <div class="relative">
+                            <span class="absolute -left-[21px] top-1.5 bg-emerald-600 rounded-full w-2 h-2"></span>
+                            <div class="flex justify-between text-xs text-slate-500">
+                                <span>18:00</span>
+                                <span class="bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded text-[10px] font-semibold">저녁식사</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-base">저녁 추천: 우리식당</h3>
+                            <p class="text-xs text-slate-600 mt-0.5">삼동면 지족리의 유명 멸치쌈밥/갈치조림 맛집 (대기 주의)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2일차 -->
+                <div class="mb-8">
+                    <div class="flex justify-between items-center mb-3">
+                        <h2 class="text-lg font-bold flex items-center gap-2 text-emerald-700">
+                            <span class="bg-emerald-600 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs">2</span>
+                            9월 16일 (수) - 금산 및 동남부 코스
+                        </h2>
+                        <!-- 구글맵 실링크 (남해로의펜션 -> 보리암 -> 상주은모래비치 -> 설리스카이워크 -> 미조식당 -> 남해돌창고 -> 남해촌집한옥카페) -->
+                        <a href="https://www.google.com/maps/dir/%EB%82%A8%ED%95%B4%EB%A1%9C%EC%9D%98%ED%8E%9C%EC%85%98/%EB%B3%B4%EB%A6%AC%EC%95%94/%EC%83%81%EC%A3%BC%EC%9D%80%EB%AA%A8%EB%9E%98%EB%B9%84%EC%B9%98/%EC%84%A4%EB%A6%AC%EC%8A%A4%EC%B9%B4%EC%9D%B4%EC%9B%8C%ED%81%AC/%EB%AF%B8%EC%A1%B0%EC%8B%9D%EB%8B%B9/%EB%82%A8%ED%95%B4%EB%8F%8C%EC%B0%BD%EA%B3%A0/%EB%82%A8%ED%95%B4%EC%B4%8C%EC%A7%91%ED%95%9C%EC%98%A5%EC%B9%B4%ED%8E%98" target="_blank" class="text-xs text-blue-600 hover:underline flex items-center gap-1 font-medium bg-blue-50 px-2 py-1 rounded">
+                            <i data-lucide="map" class="w-3.5 h-3.5"></i> 지도 경로
+                        </a>
+                    </div>
+
+                    <div class="relative border-l-2 border-emerald-200 ml-3 pl-4 space-y-4">
+                        <!-- 아침 식사 -->
+                        <div class="relative">
+                            <span class="absolute -left-[21px] top-1.5 bg-emerald-600 rounded-full w-2 h-2"></span>
+                            <div class="flex justify-between text-xs text-slate-500">
+                                <span>08:30</span>
+                                <span class="bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded text-[10px] font-semibold">아침식사</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-base">아침 추천: 남해그집</h3>
+                            <p class="text-xs text-slate-600 mt-0.5">정갈한 갈치구이정식과 간장게장으로 아침 식사</p>
+                        </div>
+
+                        <!-- 보리암 & 금산산장 -->
+                        <div class="relative">
+                            <span class="absolute -left-[21px] top-1.5 bg-emerald-600 rounded-full w-2 h-2"></span>
+                            <div class="flex justify-between text-xs text-slate-500">
+                                <span>09:30</span>
+                                <span class="bg-slate-100 px-1.5 py-0.5 rounded text-[10px]">관광 및 명소</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-base">보리암 & 금산산장</h3>
+                            <p class="text-xs text-slate-600 mt-0.5">남해 최고의 명소. 금산산장에서 바다를 보며 컵라면이나 간단한 간식 체험 가능</p>
+                        </div>
+
+                        <!-- 상주 은모래비치 -->
+                        <div class="relative">
+                            <span class="absolute -left-[21px] top-1.5 bg-emerald-600 rounded-full w-2 h-2"></span>
+                            <div class="flex justify-between text-xs text-slate-500">
+                                <span>12:00</span>
+                                <span class="bg-slate-100 px-1.5 py-0.5 rounded text-[10px]">힐링 산책</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-base">상주 은모래비치</h3>
+                            <p class="text-xs text-slate-600 mt-0.5">부드러운 모래와 울창한 송림 산책로 걷기</p>
+                        </div>
+
+                        <!-- 미조식당 (점심) -->
+                        <div class="relative">
+                            <span class="absolute -left-[21px] top-1.5 bg-emerald-600 rounded-full w-2 h-2"></span>
+                            <div class="flex justify-between text-xs text-slate-500">
+                                <span>13:00</span>
+                                <span class="bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded text-[10px] font-semibold">점심식사</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-base">미조식당 (미조항)</h3>
+                            <p class="text-xs text-slate-600 mt-0.5">백종원 추천 및 미조항 시그니처 멸치쌈밥, 갈치조림 점심 식사</p>
+                        </div>
+
+                        <!-- 설리스카이워크 -->
+                        <div class="relative">
+                            <span class="absolute -left-[21px] top-1.5 bg-emerald-600 rounded-full w-2 h-2"></span>
+                            <div class="flex justify-between text-xs text-slate-500">
+                                <span>14:30</span>
+                                <span class="bg-slate-100 px-1.5 py-0.5 rounded text-[10px]">명소 관광</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-base">설리스카이워크</h3>
+                            <p class="text-xs text-slate-600 mt-0.5">통유리 하늘길과 멋진 오션뷰가 펼쳐지는 전망대</p>
+                        </div>
+
+                        <!-- 남해 돌창고 & 한옥카페 -->
+                        <div class="relative">
+                            <span class="absolute -left-[21px] top-1.5 bg-emerald-600 rounded-full w-2 h-2"></span>
+                            <div class="flex justify-between text-xs text-slate-500">
+                                <span>16:00</span>
+                                <span class="bg-slate-100 px-1.5 py-0.5 rounded text-[10px]">카페 타임</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-base">남해돌창고 & 남해촌집 한옥카페</h3>
+                            <p class="text-xs text-slate-600 mt-0.5">남해 고유의 돌창고 전시장 관람 후, 운치 가득한 한옥 카페에서 미숫가루 및 커피 타임</p>
+                        </div>
+
+                        <!-- 저녁 식사 -->
+                        <div class="relative">
+                            <span class="absolute -left-[21px] top-1.5 bg-emerald-600 rounded-full w-2 h-2"></span>
+                            <div class="flex justify-between text-xs text-slate-500">
+                                <span>18:30</span>
+                                <span class="bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded text-[10px] font-semibold">저녁식사</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-base">저녁 추천: 자연맛집 (회정식)</h3>
+                            <p class="text-xs text-slate-600 mt-0.5">신선한 활어회와 모둠 해산물로 정갈하게 대접받는 남해 저녁 만찬</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3일차 -->
+                <div class="mb-4">
+                    <div class="flex justify-between items-center mb-3">
+                        <h2 class="text-lg font-bold flex items-center gap-2 text-emerald-700">
+                            <span class="bg-emerald-600 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs">3</span>
+                            9월 17일 (목) - 독일마을 및 귀경 코스
+                        </h2>
+                        <!-- 구글맵 실링크 (남해로의펜션 -> 물미해안전망대 -> 독일마을 -> 부어스트라덴 -> 초록스토어) -->
+                        <a href="https://www.google.com/maps/dir/%EB%82%A8%ED%95%B4%EB%A1%9C%EC%9D%98%ED%8E%9C%EC%85%98/%EB%AC%BC%EB%AF%B8%ED%95%B4%EC%95%88%EC%A0%84%EB%A7%9D%EB%8C%80/%EB%8F%85%EC%9D%BC%EB%A7%88%EC%9D%84/%EB%B6%80%EC%96%B4%EC%8A%A4%ED%8A%B8%EB%9D%BC%EB%8D%B4/%EC%B3%88%EB%A1%9D%EC%8A%A4%ED%86%A0%EC%96%B4" target="_blank" class="text-xs text-blue-600 hover:underline flex items-center gap-1 font-medium bg-blue-50 px-2 py-1 rounded">
+                            <i data-lucide="map" class="w-3.5 h-3.5"></i> 지도 경로
+                        </a>
+                    </div>
+
+                    <div class="relative border-l-2 border-emerald-200 ml-3 pl-4 space-y-4">
+                        <!-- 아침 식사 및 체크아웃 -->
+                        <div class="relative">
+                            <span class="absolute -left-[21px] top-1.5 bg-emerald-600 rounded-full w-2 h-2"></span>
+                            <div class="flex justify-between text-xs text-slate-500">
+                                <span>09:00</span>
+                                <span class="bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded text-[10px] font-semibold">아침식사 & 퇴실</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-base">아침식사 후 펜션 퇴실</h3>
+                            <p class="text-xs text-slate-600 mt-0.5">간단한 아침 식사 후 정돈하여 10시 퇴실</p>
+                        </div>
+
+                        <!-- 물미해안전망대 -->
+                        <div class="relative">
+                            <span class="absolute -left-[21px] top-1.5 bg-emerald-600 rounded-full w-2 h-2"></span>
+                            <div class="flex justify-between text-xs text-slate-500">
+                                <span>10:30</span>
+                                <span class="bg-slate-100 px-1.5 py-0.5 rounded text-[10px]">스릴 & 뷰</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-base">물미해안전망대</h3>
+                            <p class="text-xs text-slate-600 mt-0.5">바다 위에 떠 있는 듯한 짜릿함과 스카이워크 구경하기</p>
+                        </div>
+
+                        <!-- 독일마을 -->
+                        <div class="relative">
+                            <span class="absolute -left-[21px] top-1.5 bg-emerald-600 rounded-full w-2 h-2"></span>
+                            <div class="flex justify-between text-xs text-slate-500">
+                                <span>11:30</span>
+                                <span class="bg-slate-100 px-1.5 py-0.5 rounded text-[10px]">이국적 풍경</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-base">독일마을</h3>
+                            <p class="text-xs text-slate-600 mt-0.5">독일식 주택과 주황색 지붕의 이국적 마을 구경 및 기념품 숍 투어</p>
+                        </div>
+
+                        <!-- 부어스트라덴 (점심) -->
+                        <div class="relative">
+                            <span class="absolute -left-[21px] top-1.5 bg-emerald-600 rounded-full w-2 h-2"></span>
+                            <div class="flex justify-between text-xs text-slate-500">
+                                <span>12:30</span>
+                                <span class="bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded text-[10px] font-semibold">점심식사</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-base">부어스트라덴 (점심)</h3>
+                            <p class="text-xs text-slate-600 mt-0.5">정통 독일식 수제 소시지, 슈니첼, 수제 맥주(운전자는 무알코올!)로 색다른 점심</p>
+                        </div>
+
+                        <!-- 초록스토어 & 출발 -->
+                        <div class="relative">
+                            <span class="absolute -left-[21px] top-1.5 bg-emerald-600 rounded-full w-2 h-2"></span>
+                            <div class="flex justify-between text-xs text-slate-500">
+                                <span>13:40</span>
+                                <span class="bg-slate-100 px-1.5 py-0.5 rounded text-[10px]">마지막 여정</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-base">초록스토어</h3>
+                            <p class="text-xs text-slate-600 mt-0.5">감성 넘치는 문구, 도서, 기념품이 가득한 소품숍 구경 및 음료 충전</p>
+                        </div>
+
+                        <!-- 귀경길 출발 -->
+                        <div class="relative">
+                            <span class="absolute -left-[21px] top-1.5 bg-amber-500 rounded-full w-2 h-2"></span>
+                            <div class="flex justify-between text-xs text-slate-500">
+                                <span>14:30</span>
+                                <span class="bg-amber-500 text-white px-1.5 py-0.5 rounded text-[10px] font-semibold">귀경 출발</span>
+                            </div>
+                            <h3 class="font-bold text-slate-900 text-base">남해 출발 및 귀경</h3>
+                            <p class="text-xs text-slate-600 mt-0.5">안전 운전하며 집으로 귀가</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAGE 2: 체크리스트 -->
+            <div id="page-checklist" class="page-content hidden">
+                <div class="mb-4">
+                    <h2 class="text-xl font-bold text-slate-900 mb-2">여행 체크리스트</h2>
+                    <p class="text-xs text-slate-500">여행 출발 전 꼭 챙겨야 할 필수 아이템들을 체크하세요.</p>
+                </div>
+
+                <div class="space-y-6">
+                    <!-- 필수 서류 / 결제 -->
+                    <div>
+                        <h3 class="text-sm font-bold text-emerald-700 bg-emerald-50 px-3 py-1.5 rounded-lg mb-2">필수품 및 차량</h3>
+                        <div id="checklist-basic" class="space-y-2">
+                            <!-- Items dynamically loaded or hardcoded -->
+                        </div>
+                    </div>
+
+                    <!-- 개인 소지품 -->
+                    <div>
+                        <h3 class="text-sm font-bold text-emerald-700 bg-emerald-50 px-3 py-1.5 rounded-lg mb-2">60대 부부 맞춤 헬스케어</h3>
+                        <div id="checklist-health" class="space-y-2">
+                            <!-- Items -->
+                        </div>
+                    </div>
+
+                    <!-- 의류 및 기타 -->
+                    <div>
+                        <h3 class="text-sm font-bold text-emerald-700 bg-emerald-50 px-3 py-1.5 rounded-lg mb-2">기타 용품</h3>
+                        <div id="checklist-etc" class="space-y-2">
+                            <!-- Items -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 사용자 커스텀 아이템 추가 -->
+                <div class="mt-6 border-t border-slate-100 pt-4">
+                    <h3 class="text-sm font-bold text-slate-800 mb-2">개인 준비물 추가</h3>
+                    <div class="flex gap-2">
+                        <input type="text" id="new-todo-input" placeholder="예: 카메라, 양산 등" class="flex-1 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                        <button onclick="addCustomTodo()" class="bg-emerald-600 text-white px-4 py-2 rounded-lg text-sm font-bold hover:bg-emerald-700">추가</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAGE 3: 예산 관리 -->
+            <div id="page-budget" class="page-content hidden">
+                <div class="mb-4">
+                    <h2 class="text-xl font-bold text-slate-900 mb-1">여행 예산 현황</h2>
+                    <p class="text-xs text-slate-500">총 예산 1,000,000원에 맞춘 2박 3일 지출 현황</p>
+                </div>
+
+                <!-- 예산 진행 바 -->
+                <div class="bg-slate-100 p-4 rounded-xl mb-6">
+                    <div class="flex justify-between text-xs text-slate-500 mb-1">
+                        <span>현재 지출: <span id="used-budget-text" class="font-bold text-slate-800">0원</span></span>
+                        <span>남은 예산: <span id="remain-budget-text" class="font-bold text-emerald-600">0원</span></span>
+                    </div>
+                    <div class="w-full bg-slate-200 rounded-full h-3 overflow-hidden">
+                        <div id="budget-progress" class="bg-emerald-600 h-3 rounded-full transition-all duration-300" style="width: 0%"></div>
+                    </div>
+                    <div class="flex justify-between text-xs text-slate-400 mt-1">
+                        <span>0원</span>
+                        <span>총 1,000,000원</span>
+                    </div>
+                </div>
+
+                <!-- 지출 항목 내역 -->
+                <div class="space-y-3">
+                    <div class="flex justify-between items-center">
+                        <h3 class="text-sm font-bold text-slate-800">지출 세부 내역</h3>
+                        <button onclick="resetBudget()" class="text-xs text-slate-400 hover:text-slate-600 flex items-center gap-1">초기화</button>
+                    </div>
+                    
+                    <div id="budget-list" class="space-y-2">
+                        <!-- Budget Items rendered here -->
+                    </div>
+                </div>
+
+                <!-- 사용자 직접 지출 입력 -->
+                <div class="mt-6 border-t border-slate-100 pt-4">
+                    <h3 class="text-sm font-bold text-slate-800 mb-2">실제 추가 지출 기록</h3>
+                    <div class="space-y-2">
+                        <input type="text" id="expense-name" placeholder="지출 내용 (예: 기념품 구입)" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                        <div class="flex gap-2">
+                            <input type="number" id="expense-amount" placeholder="금액 (원)" class="flex-1 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                            <button onclick="addNewExpense()" class="bg-emerald-600 text-white px-4 py-2 rounded-lg text-sm font-bold hover:bg-emerald-700">지출 등록</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- Bottom Navigation Bar -->
+        <nav class="absolute bottom-0 left-0 right-0 bg-white border-t border-slate-200 flex justify-around py-2 z-50">
+            <button onclick="switchTab('schedule')" id="btn-schedule" class="flex flex-col items-center gap-1 text-emerald-600 font-bold text-xs py-1 transition-all">
+                <i data-lucide="calendar" class="w-5 h-5"></i>
+                <span>일정 계획</span>
+            </button>
+            <button onclick="switchTab('checklist')" id="btn-checklist" class="flex flex-col items-center gap-1 text-slate-400 text-xs py-1 transition-all">
+                <i data-lucide="check-square" class="w-5 h-5"></i>
+                <span>체크리스트</span>
+            </button>
+            <button onclick="switchTab('budget')" id="btn-budget" class="flex flex-col items-center gap-1 text-slate-400 text-xs py-1 transition-all">
+                <i data-lucide="wallet" class="w-5 h-5"></i>
+                <span>예산부</span>
+            </button>
+        </nav>
+    </div>
+
+    <!-- Application Script -->
+    <script>
+        // Default App state
+        const appState = {
+            todos: [
+                { id: 1, text: '자동차 사전 점검 (오일, 타이어)', category: 'basic', checked: false },
+                { id: 2, text: '신분증 지참 (보리암 등 할인 혜택용)', category: 'basic', checked: false },
+                { id: 3, text: '펜션 예약 확인 문자 체크', category: 'basic', checked: false },
+                { id: 4, text: '개인 복용 상비약 및 영양제', category: 'health', checked: false },
+                { id: 5, text: '무릎 보호대 및 등산용 모자', category: 'health', checked: false },
+                { id: 6, text: '편한 걷기용 운동화 착용', category: 'health', checked: false },
+                { id: 7, text: '선크림 및 선글라스', category: 'etc', checked: false },
+                { id: 8, text: '비상용 우산/우비', category: 'etc', checked: false },
+                { id: 9, text: '카메라 및 보조배터리', category: 'etc', checked: false },
+            ],
+            budget: [
+                { id: 1, name: '남해로의펜션 (2박 예약완료)', category: '숙박', amount: 300000, isFixed: true },
+                { id: 2, name: '주유비 및 통행료 (자차)', category: '교통', amount: 150000, isFixed: false },
+                { id: 3, name: '15일 점심: 다랭이맛집', category: '식비', amount: 60000, isFixed: false },
+                { id: 4, name: '15일 카페: 더웨이닝커피', category: '식비', amount: 25000, isFixed: false },
+                { id: 5, name: '15일 저녁: 우리식당 (멸치쌈밥)', category: '식비', amount: 70000, isFixed: false },
+                { id: 6, name: '16일 아침: 남해그집 (갈치구이)', category: '식비', amount: 80000, isFixed: false },
+                { id: 7, name: '16일 보리암 입장료 및 주차비', category: '관광', amount: 12000, isFixed: false },
+                { id: 8, name: '16일 점심: 미조식당 (멸치회)', category: '식비', amount: 70000, isFixed: false },
+                { id: 9, name: '16일 설리스카이워크 입장료', category: '관광', amount: 10000, isFixed: false },
+                { id: 10, name: '16일 저녁: 자연맛집 (회정식)', category: '식비', amount: 120000, isFixed: false },
+                { id: 11, name: '17일 점심: 부어스트라덴', category: '식비', amount: 60000, isFixed: false },
+                { id: 12, name: '예비비 및 음료값', category: '기타', amount: 43000, isFixed: false },
+            ],
+            totalBudget: 1000000
+        };
+
+        // Initialize state on load
+        window.addEventListener('DOMContentLoaded', () => {
+            // Load custom state from localStorage if exists
+            const savedState = localStorage.getItem('namhae_trip_state');
+            if (savedState) {
+                try {
+                    const parsed = JSON.parse(savedState);
+                    appState.todos = parsed.todos || appState.todos;
+                    appState.budget = parsed.budget || appState.budget;
+                } catch (e) {
+                    console.error("데이터 로드 실패, 기본값으로 시작합니다.");
+                }
+            }
+            
+            renderChecklist();
+            renderBudget();
+            lucide.createIcons();
+        });
+
+        // Save State
+        function saveToStorage() {
+            localStorage.setItem('namhae_trip_state', JSON.stringify(appState));
+        }
+
+        // Tab Switch Logic
+        function switchTab(tabName) {
+            document.querySelectorAll('.page-content').forEach(p => p.classList.add('hidden'));
+            document.getElementById(`page-${tabName}`).classList.remove('hidden');
+
+            const tabs = ['schedule', 'checklist', 'budget'];
+            tabs.forEach(t => {
+                const btn = document.getElementById(`btn-${t}`);
+                if (t === tabName) {
+                    btn.classList.add('text-emerald-600', 'font-bold');
+                    btn.classList.remove('text-slate-400');
+                } else {
+                    btn.classList.remove('text-emerald-600', 'font-bold');
+                    btn.classList.add('text-slate-400');
+                }
+            });
+        }
+
+        // Render Checklist
+        function renderChecklist() {
+            const basicContainer = document.getElementById('checklist-basic');
+            const healthContainer = document.getElementById('checklist-health');
+            const etcContainer = document.getElementById('checklist-etc');
+
+            basicContainer.innerHTML = '';
+            healthContainer.innerHTML = '';
+            etcContainer.innerHTML = '';
+
+            appState.todos.forEach(todo => {
+                const itemHTML = `
+                    <div class="flex items-center justify-between p-2.5 rounded-lg border border-slate-100 hover:bg-slate-50 transition-colors">
+                        <label class="flex items-center gap-3 cursor-pointer flex-1">
+                            <input type="checkbox" ${todo.checked ? 'checked' : ''} onchange="toggleTodo(${todo.id})" class="w-5 h-5 rounded border-slate-300 text-emerald-600 focus:ring-emerald-500 accent-emerald-600">
+                            <span class="text-sm ${todo.checked ? 'line-through text-slate-400' : 'text-slate-700'} font-medium">${todo.text}</span>
+                        </label>
+                        <button onclick="deleteTodo(${todo.id})" class="text-slate-300 hover:text-rose-500 p-1">
+                            <i data-lucide="trash-2" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                `;
+
+                if (todo.category === 'basic') {
+                    basicContainer.insertAdjacentHTML('beforeend', itemHTML);
+                } else if (todo.category === 'health') {
+                    healthContainer.insertAdjacentHTML('beforeend', itemHTML);
+                } else {
+                    etcContainer.insertAdjacentHTML('beforeend', itemHTML);
+                }
+            });
+            lucide.createIcons();
+        }
+
+        function toggleTodo(id) {
+            const item = appState.todos.find(t => t.id === id);
+            if (item) {
+                item.checked = !item.checked;
+                saveToStorage();
+                renderChecklist();
+            }
+        }
+
+        function addCustomTodo() {
+            const input = document.getElementById('new-todo-input');
+            const val = input.value.trim();
+            if (!val) return;
+
+            const newItem = {
+                id: Date.now(),
+                text: val,
+                category: 'etc',
+                checked: false
+            };
+
+            appState.todos.push(newItem);
+            input.value = '';
+            saveToStorage();
+            renderChecklist();
+        }
+
+        function deleteTodo(id) {
+            appState.todos = appState.todos.filter(t => t.id !== id);
+            saveToStorage();
+            renderChecklist();
+        }
+
+        // Render Budget
+        function renderBudget() {
+            const listContainer = document.getElementById('budget-list');
+            listContainer.innerHTML = '';
+
+            let totalSpent = 0;
+
+            appState.budget.forEach(item => {
+                totalSpent += item.amount;
+                const formattedAmount = item.amount.toLocaleString();
+                const badgeColor = item.isFixed ? 'bg-indigo-50 text-indigo-700 border-indigo-200' : 'bg-amber-50 text-amber-700 border-amber-200';
+                
+                const itemHTML = `
+                    <div class="flex items-center justify-between p-3 rounded-xl border border-slate-100 bg-white shadow-sm">
+                        <div class="flex items-center gap-2">
+                            <span class="text-[10px] px-1.5 py-0.5 rounded-full border ${badgeColor}">${item.category}</span>
+                            <div>
+                                <h4 class="text-sm font-bold text-slate-800">${item.name}</h4>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="text-sm font-bold text-slate-900">${formattedAmount}원</span>
+                            ${item.isFixed ? '<span class="w-4"></span>' : `
+                                <button onclick="deleteExpense(${item.id})" class="text-slate-300 hover:text-rose-500">
+                                    <i data-lucide="x" class="w-4 h-4"></i>
+                                </button>
+                            `}
+                        </div>
+                    </div>
+                `;
+                listContainer.insertAdjacentHTML('beforeend', itemHTML);
+            });
+
+            const remainBudget = appState.totalBudget - totalSpent;
+            const progressPercent = Math.min((totalSpent / appState.totalBudget) * 100, 100);
+
+            document.getElementById('used-budget-text').innerText = `${totalSpent.toLocaleString()}원`;
+            document.getElementById('remain-budget-text').innerText = `${remainBudget.toLocaleString()}원`;
+            
+            const progressBar = document.getElementById('budget-progress');
+            progressBar.style.width = `${progressPercent}%`;
+
+            if (totalSpent > appState.totalBudget) {
+                progressBar.classList.remove('bg-emerald-600');
+                progressBar.classList.add('bg-rose-600');
+                document.getElementById('remain-budget-text').className = 'font-bold text-rose-600';
+            } else {
+                progressBar.classList.remove('bg-rose-600');
+                progressBar.classList.add('bg-emerald-600');
+                document.getElementById('remain-budget-text').className = 'font-bold text-emerald-600';
+            }
+            lucide.createIcons();
+        }
+
+        function addNewExpense() {
+            const nameInput = document.getElementById('expense-name');
+            const amountInput = document.getElementById('expense-amount');
+
+            const name = nameInput.value.trim();
+            const amount = parseInt(amountInput.value);
+
+            if (!name || isNaN(amount) || amount <= 0) {
+                alert("지출 품목과 올바른 금액을 입력해 주세요.");
+                return;
+            }
+
+            const newExpense = {
+                id: Date.now(),
+                name: name,
+                category: '추가지출',
+                amount: amount,
+                isFixed: false
+            };
+
+            appState.budget.push(newExpense);
+            nameInput.value = '';
+            amountInput.value = '';
+            saveToStorage();
+            renderBudget();
+        }
+
+        function deleteExpense(id) {
+            appState.budget = appState.budget.filter(b => b.id !== id);
+            saveToStorage();
+            renderBudget();
+        }
+
+        function resetBudget() {
+            if (confirm("예산 및 실제 지출 기록을 초기 기본 상태로 되돌릴까요?")) {
+                appState.budget = [
+                    { id: 1, name: '남해로의펜션 (2박 예약완료)', category: '숙박', amount: 300000, isFixed: true },
+                    { id: 2, name: '주유비 및 통행료 (자차)', category: '교통', amount: 150000, isFixed: false },
+                    { id: 3, name: '15일 점심: 다랭이맛집', category: '식비', amount: 60000, isFixed: false },
+                    { id: 4, name: '15일 카페: 더웨이닝커피', category: '식비', amount: 25000, isFixed: false },
+                    { id: 5, name: '15일 저녁: 우리식당 (멸치쌈밥)', category: '식비', amount: 70000, isFixed: false },
+                    { id: 6, name: '16일 아침: 남해그집 (갈치구이)', category: '식비', amount: 80000, isFixed: false },
+                    { id: 7, name: '16일 보리암 입장료 및 주차비', category: '관광', amount: 12000, isFixed: false },
+                    { id: 8, name: '16일 점심: 미조식당 (멸치회)', category: '식비', amount: 70000, isFixed: false },
+                    { id: 9, name: '16일 설리스카이워크 입장료', category: '관광', amount: 10000, isFixed: false },
+                    { id: 10, name: '16일 저녁: 자연맛집 (회정식)', category: '식비', amount: 120000, isFixed: false },
+                    { id: 11, name: '17일 점심: 부어스트라덴', category: '식비', amount: 60000, isFixed: false },
+                    { id: 12, name: '예비비 및 음료값', category: '기타', amount: 43000, isFixed: false },
+                ];
+                saveToStorage();
+                renderBudget();
+            }
+        }
+    </script>
+</body>
+</html>
+
+```
